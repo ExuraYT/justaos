@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="JUSTAOS">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="theme-color" content="#6995B1">
+  <title>JUSTAOS</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="apple-touch-startup-image" href="icons/startup-750x1334.png"
+        media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2)">
+  <link rel="stylesheet" href="css/os.css">
+  <link rel="stylesheet" href="css/system.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+  <div id="os" class="os locked booting">
+    <div class="layer wallpaper"></div>
+
+    <div id="home" class="layer home locked">
+      <button id="edit-done" class="edit-done" type="button">Done</button>
+      <div id="pages" class="pages"><div id="track" class="track"></div></div>
+      <div id="dots" class="dots"></div>
+      <div id="dock" class="dock"></div>
+    </div>
+
+    <div id="search" class="layer search"></div>
+
+    <div id="windows" class="layer windows"></div>
+
+    <div id="lock" class="layer lock">
+      <div class="layer wallpaper"></div>
+      <div class="layer lock-scrim"></div>
+      <div class="lock-clock">
+        <div id="lock-time" class="lock-time">--:--</div>
+        <div id="lock-date" class="lock-date"></div>
+      </div>
+      <div id="lock-notes" class="lock-notes"></div>
+      <div class="lock-hint">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg>
+        <span>Swipe up to unlock</span>
+      </div>
+      <div id="lock-pin" class="lock-pin">
+        <div id="pin-title" class="pin-title">Enter PIN</div>
+        <div id="pin-dots" class="pin-dots"></div>
+        <div id="pin-pad" class="pin-pad"></div>
+        <button id="pin-cancel" class="pin-cancel" type="button">Cancel</button>
+      </div>
+    </div>
+
+    <div id="homebar" class="homebar"></div>
+    <div id="banner" class="banner"></div>
+    <div id="statusbar" class="statusbar"></div>
+    <div id="pullzone" class="pullzone"></div>
+    <div id="control" class="layer control"></div>
+    <div id="brightness" class="layer brightness"></div>
+
+    <div id="boot" class="layer boot">
+      <div id="boot-logo" class="boot-logo"></div>
+      <div class="boot-word"><b>JUSTA</b>OS</div>
+      <div class="boot-bar"><i></i></div>
+    </div>
+  </div>
+  <noscript>JUSTAOS needs JavaScript.</noscript>
+
+  <script src="js/core.js"></script>
+  <script src="js/system.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/apps.js"></script>
+  <script src="js/apps/settings.js"></script>
+  <script src="js/apps/notes.js"></script>
+  <script src="js/apps/calculator.js"></script>
+  <script src="js/apps/clock.js"></script>
+  <script src="js/apps/weather.js"></script>
+  <script src="js/apps/gallery.js"></script>
+  <script src="js/apps/music.js"></script>
+  <script src="js/apps/browser.js"></script>
+  <script src="js/apps/store.js"></script>
+  <script src="js/apps/extra.js"></script>
+  <script src="js/apps/extra2.js"></script>
+  <script src="js/apps/metronome.js"></script>
+  <script src="js/apps/about.js"></script>
+  <script src="js/notify.js"></script>
+  <script src="js/home.js"></script>
+  <script src="js/windows.js"></script>
+  <script src="js/lock.js"></script>
+  <script src="js/statusbar.js"></script>
+  <script src="js/control.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/sysextras.js"></script>
+  <script src="js/boot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
